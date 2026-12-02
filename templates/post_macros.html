@@ -1,4 +1,4 @@
-{% macro title(page) %}
+{% component post_title(page, @config) %}
     <header>
         <h2 class="c-title c-article__title"><a href="{{ page.permalink }}">{{ page.title | markdown | striptags | safe }}</a></h2>
         <p class="c-article__meta">
@@ -18,4 +18,4 @@
         </div>
         {%- endif %}
     </header>
-{% endmacro title %}
+{% endcomponent post_title %}

@@ -1,4 +1,4 @@
-{% macro favicon() %}
+{% component favicon(@config) %}
 
 {%- if config.extra.silk.favicon.ico %}
 <link rel="icon" href="{{ get_url(path=config.extra.silk.favicon.ico) }}" type="image/x-icon">
@@ -16,4 +16,4 @@
 <link rel="apple-touch-icon" href="{{ get_url(path=config.extra.silk.favicon.apple) }}">
 {% endif -%}
 
-{% endmacro %}
+{% endcomponent favicon %}
