@@ -21,7 +21,7 @@
         </author>
         {%- endif %}
 		<published>{{ page.date | date(format="%Y-%m-%dT%H:%M:%S%:z") }}</published>
-		<updated>{{ page.updated or page.date | date(format="%Y-%m-%dT%H:%M:%S%:z") }}</updated>
+		<updated>{{ (page.updated or page.date) | date(format="%Y-%m-%dT%H:%M:%S%:z") }}</updated>
 		<link href="{{ page.permalink | safe }}"/>
 		<link rel="alternate" href="{{ page.permalink | safe }}" type="text/html"/>
 		<id>{{ page.permalink | safe }}</id>
